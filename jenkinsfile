@@ -41,7 +41,7 @@ pipeline {
 
                             sh """
                                 ${scanner}/bin/sonar-scanner \
-                                -Dsonar.projectKey=Frontd1Frontend\
+                                -Dsonar.projectKey=Frontd1-Frontend\
                                 -Dsonar.sources=. \
                                 -Dsonar.exclusions=node_modules/**,dist/**
                             """
