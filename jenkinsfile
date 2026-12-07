@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         AWS_REGION = 'ap-south-1'
-        S3_BUCKET = 'porchelvan-site-2026'
+        S3_BUCKET = 'porchelvan-bb-2023'
         CLOUDFRONT_ID = 'E33GTNQN0BQEKW'
     }
 
@@ -41,7 +41,7 @@ pipeline {
 
                             sh """
                                 ${scanner}/bin/sonar-scanner \
-                                -Dsonar.projectKey=Frontd1-Frontend\
+                                -Dsonar.projectKey=New-front\
                                 -Dsonar.sources=. \
                                 -Dsonar.exclusions=node_modules/**,dist/**
                             """
